@@ -73,6 +73,7 @@ public class DaeHyuk {
 <div align="center">
 
 [![Earlybird](https://img.shields.io/badge/prgrms--be--adv--devcourse%2Fbeadv7__7__earlybird__BE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prgrms-be-adv-devcourse/beadv7_7_earlybird_BE)
+[![Earlybird](https://img.shields.io/badge/prgrms--be--adv--devcourse%2Fbeadv7__7__earlybird__BE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prgrms-be-adv-devcourse/beadv7_7_earlybird_FE)
 
 </div>
 
