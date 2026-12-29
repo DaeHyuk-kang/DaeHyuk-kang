@@ -73,6 +73,7 @@ public class DaeHyuk {
 <div align="center">
 
 [![Earlybird](https://img.shields.io/badge/prgrms--be--adv--devcourse%2Fbeadv7__7__earlybird__BE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prgrms-be-adv-devcourse/beadv7_7_earlybird_BE)
+[![Earlybird FE](https://img.shields.io/badge/prgrms--be--adv--devcourse%2Fbeadv7__7__earlybird__FE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prgrms-be-adv-devcourse/beadv7_7_earlybird_FE)
 
 </div>
 
@@ -81,6 +82,7 @@ public class DaeHyuk {
 - `Spring Boot 4.1` · `Spring Cloud 2025.1.2` · `Java 21` Gradle 멀티모듈 **MSA (13개 서비스)**
 - 도메인 간 참조를 **객체가 아닌 ID로만** 두고, 포트 인터페이스 + HTTP 어댑터로 호출하는 구조
 - 담당: **project-service** (펀딩 프로젝트 · 리워드 · Elasticsearch 검색/자동완성 · 리워드 재고 동시성 제어), **file-service** (S3 presigned URL)
+- 프론트엔드(`React` · `TypeScript` · `Vite`) 개발 주도
 - Testcontainers 기반 통합 테스트 + k6 부하 테스트로 검증
 
 ---
